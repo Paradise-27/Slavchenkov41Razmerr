@@ -95,6 +95,6 @@
                 </DataTemplate>
             </ListView.ItemTemplate>
         </ListView>
-        <Button Name="OrderBtn" Grid.Row="3" Content="Просмотр заказа"  Click="OrderBtn_Click"  Visibility="Collapsed" HorizontalAlignment="Right" Margin="10" Padding="15,5" FontSize="20" />
+        <Button Name="OrderBtn" Grid.Row="3" Content="Просмотр заказа"  Click="OrderBtn_Click"  Visibility="Collapsed" HorizontalAlignment="Right" Margin="10" FontSize="20" />
     </Grid>
 </Page>
