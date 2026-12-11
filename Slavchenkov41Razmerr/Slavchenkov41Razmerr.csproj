@@ -66,37 +66,37 @@
       <DependentUpon>AuthPage.xaml</DependentUpon>
     </Compile>
     <Compile Include="Order.cs">
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
     <Compile Include="OrderProduct.cs">
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
     <Compile Include="PickupPoint.cs">
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
     <Compile Include="Product.cs">
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
     <Compile Include="Role.cs">
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
-    <Compile Include="SlavchenkovDB.Context.cs">
+    <Compile Include="Slavchenkov.Context.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>SlavchenkovDB.Context.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.Context.tt</DependentUpon>
     </Compile>
-    <Compile Include="SlavchenkovDB.cs">
+    <Compile Include="Slavchenkov.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
-    <Compile Include="SlavchenkovDB.Designer.cs">
+    <Compile Include="Slavchenkov.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>SlavchenkovDB.edmx</DependentUpon>
+      <DependentUpon>Slavchenkov.edmx</DependentUpon>
     </Compile>
     <Compile Include="User.cs">
-      <DependentUpon>SlavchenkovDB.tt</DependentUpon>
+      <DependentUpon>Slavchenkov.tt</DependentUpon>
     </Compile>
     <Page Include="AddEditPage.xaml">
       <SubType>Designer</SubType>
@@ -154,12 +154,12 @@
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
-    <EntityDeploy Include="SlavchenkovDB.edmx">
+    <EntityDeploy Include="Slavchenkov.edmx">
       <Generator>EntityModelCodeGenerator</Generator>
-      <LastGenOutput>SlavchenkovDB.Designer.cs</LastGenOutput>
+      <LastGenOutput>Slavchenkov.Designer.cs</LastGenOutput>
     </EntityDeploy>
-    <None Include="SlavchenkovDB.edmx.diagram">
-      <DependentUpon>SlavchenkovDB.edmx</DependentUpon>
+    <None Include="Slavchenkov.edmx.diagram">
+      <DependentUpon>Slavchenkov.edmx</DependentUpon>
     </None>
   </ItemGroup>
   <ItemGroup>
@@ -181,15 +181,17 @@
     <Resource Include="photos\H782T5.jpg" />
     <Resource Include="photos\J384T6.jpg" />
     <Resource Include="photos\А112Т4.jpg" />
-    <Content Include="SlavchenkovDB.Context.tt">
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Slavchenkov.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
-      <LastGenOutput>SlavchenkovDB.Context.cs</LastGenOutput>
-      <DependentUpon>SlavchenkovDB.edmx</DependentUpon>
+      <DependentUpon>Slavchenkov.edmx</DependentUpon>
+      <LastGenOutput>Slavchenkov.Context.cs</LastGenOutput>
     </Content>
-    <Content Include="SlavchenkovDB.tt">
+    <Content Include="Slavchenkov.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>SlavchenkovDB.edmx</DependentUpon>
-      <LastGenOutput>SlavchenkovDB.cs</LastGenOutput>
+      <DependentUpon>Slavchenkov.edmx</DependentUpon>
+      <LastGenOutput>Slavchenkov.cs</LastGenOutput>
     </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

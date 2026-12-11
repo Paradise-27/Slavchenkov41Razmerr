@@ -104,5 +104,10 @@ namespace Slavchenkov41Razmerr
         {
             UpdateServices();
         }
+
+        private void MenuItem_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
