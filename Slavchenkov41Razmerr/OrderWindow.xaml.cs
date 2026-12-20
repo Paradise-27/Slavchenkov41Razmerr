@@ -12,6 +12,7 @@ namespace Slavchenkov41Razmerr
         private List<Product> selectedProducts;
         private User _currentUser;
         private int _orderID;
+        private int _deliveryDays = 6;
 
         public OrderWindow(List<OrderProduct> selectedOrderProducts, List<Product> selectedProducts, User user, int orderID)
         {
@@ -46,11 +47,12 @@ namespace Slavchenkov41Razmerr
 
         private void SetDeliveryDate()
         {
-            // Если все товары в заказе есть на складе в количестве > 3, доставка 3 дня, иначе 6 дней
-            bool allInStockMoreThanThree = selectedProducts.All(p => p.ProductQuantityInStock > 3);
-            int daysToAdd = allInStockMoreThanThree ? 3 : 6;
-            DeliveryDP.SelectedDate = DateTime.Now.AddDays(daysToAdd);
+            bool allInStock = selectedProducts.All(
+                p => p.ProductQuantityInStock > 3 && p.Quantity <= p.ProductQuantityInStock);
+            _deliveryDays = allInStock ? 3 : 6;
+            DeliveryDP.SelectedDate = DateTime.Today.AddDays(_deliveryDays);
         }
+
 
         private void CalculateTotals()
         {
@@ -175,7 +177,14 @@ namespace Slavchenkov41Razmerr
                 }
                 context.SaveChanges();
 
-                MessageBox.Show($"Заказ №{newOrder.OrderID} успешно оформлен! Код получения: {code}", "Успех", MessageBoxButton.OK, MessageBoxImage.Information);
+                MessageBox.Show(
+                    $"Заказ №{newOrder.OrderID} успешно оформлен!\n" +
+                    $"Срок доставки: {_deliveryDays} дн. (до {newOrder.OrderDeliveryDate:dd.MM.yyyy})\n" +
+                    $"Код получения: {code}",
+                    "Талон заказа",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Information);
+
 
                 // Очищаем корзину и закрываем окно
                 selectedProducts.Clear();
